@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" shape-rendering="crispEdges">
+  <defs><path id="glint" d="M0-2h1v2h2v1H1v2H0V1h-2V0h2z"/></defs>
+  <path fill="#52699a" d="M4 19h1v1H4zM9 7h1v1H9zM28 14h1v1h-1zM11 59h1v1h-1zm10-6h1v1h-1zm-3-14h1v1h-1zM58 5h1v1h-1zm27 2h1v1h-1zm-7 8h1v1h-1zm6 13h1v1h-1zm-9 12h1v1h-1zM91 54h1v1h-1zm-22 5h1v1h-1z"/>
+  <use href="#glint" x="16" y="21" fill="#8bcaff"/>
+  <use href="#glint" x="83" y="46" fill="#ffd190"/>
+  <path fill="#f8f0db" d="M7 44h1v1H7zM89 18h1v1h-1zM67 11h1v1h-1zM22 31h1v1h-1z"/>
+</svg>

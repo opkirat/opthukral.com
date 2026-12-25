@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" shape-rendering="crispEdges">
+  <defs>
+    <path id="orbit" d="M3 1h5v1h3v1h2v1h2v1h2v2h2v1h1v1h2v2h2v2h2v2h2v2h1v1h1v2h2v2h1v2h1v2h1v2h1v3h1v3h-1v-2h-1v-3h-1v-2h-1v-2h-2v-2h-1v-1h-1v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-1h-1v-1h-2V9h-1V8h-2V7h-2V6H9V5H6V4H4v4h1v3h1v2h1v2h1v1h1v2h2v2h1v1h1v1h1v1h1v1h1v1h1v1h1v1h2v2h2v1h1v1h2v1h1v1h2v1h2v1h2v1h4v1h-5v-1h-3v-1h-2v-1h-2v-1h-2v-1h-2v-1h-2v-2h-2v-1h-1v-1h-1v-1h-2v-2h-2v-2H8v-2H7v-1H6v-2H5v-1H4v-2H3v-2H2V9H1V4h1V2h1z"/>
+    <g id="atom">
+      <path fill="#4bcddb" d="M2 0h3v1h1v1h1v3H6v1H5v1H2V6H1V5H0V2h1V1h1z"/>
+      <path fill="#9feff1" d="M2 0h3v1h1v3H5v1H4v1H1V5H0V2h1V1h1z"/>
+      <path fill="#ebffff" d="M2 1h2v1H2zM1 2h1v1H1z"/>
+    </g>
+  </defs>
+  <use href="#orbit" fill="#657aff"/>
+  <use href="#atom" x="32" y="32"/>
+  <use href="#orbit" transform="translate(40 0) scale(-1 1)" fill="#35baff"/>
+  <path fill="#35baff" d="M4 29h1v2H4v3H3v2h2v1H2v-4h1v-2h1z"/>
+  <use href="#atom" x="2" y="24"/>
+  <use href="#atom" x="32" y="10"/>
+</svg>

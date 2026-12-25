@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#faf8f1" />
+    <title>Opkirat Thukral</title>
+    <meta
+      name="description"
+      content="Opkirat Thukral studies Applied Mathematics at the University of Waterloo, majoring in Scientific Machine Learning. Previously a Data Engineering Intern at Sanofi and Toyota."
+    />
+    <meta property="og:title" content="Opkirat Thukral" />
+    <meta
+      property="og:description"
+      content="Applied Mathematics and Scientific Machine Learning at Waterloo. Data engineering internships at Sanofi and Toyota."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://opthukral.me/" />
+    <meta property="og:image" content="https://opthukral.me/preview.png" />
+    <meta
+      property="og:image:alt"
+      content="Opkirat Thukral’s homepage overlooking a pixel-art sunset in the mountains."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:creator" content="@opthukral" />
+    <link rel="canonical" href="https://opthukral.me/" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="preload" href="./fonts/geist.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./style.css" />
+    <noscript>
+      <style>
+        button,
+        #open-terminal,
+        .divider,
+        .landscape-tools {
+          display: none;
+        }
+        #top {
+          min-height: 440px;
+          height: 60vh;
+        }
+        .crossing,
+        #fire {
+          display: none;
+        }
+      </style>
+    </noscript>
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body>
+    <main>
+      <div id="top">
+        <header>
+          <a class="mascot" href="#about" aria-label="Meet Opkirat, also known as OP">
+            <img src="./icon.svg" alt="" width="45" height="30" />
+          </a>
+          <nav aria-label="Main">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#side-quests">Side quests</a>
+            <a class="out" href="https://www.linkedin.com/in/opthukral/" rel="noopener" target="_blank"
+              >LinkedIn<svg
+                width="15"
+                height="15"
+                viewBox="0 0 16 16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+              >
+                <path d="M3 13 13 3M3 3h10v10" /></svg
+            ></a>
+            <span class="divider"></span>
+            <button id="theme" aria-label="Switch to night" title="Switch to night">
+              <svg class="moon" width="22" height="22" viewBox="0 0 22 22" fill="currentColor">
+                <path
+                  d="M8 1h4v2H8v8h2v2h2v2h7v-2h2v4h-2v2h-2v2H7v-2H4v-2H2v-3H1V8h2V5h2V3h3zM7 5v2H5v2H3v4h1v3h2v2h2v1h8v-2h-5v-2H9v-2H7v-2H6V5z"
+                  fill-rule="evenodd"
+                />
+              </svg>
+              <svg class="sun" width="22" height="22" viewBox="0 0 22 22" fill="currentColor">
+                <path
+                  d="M10 0h2v4h-2zm0 18h2v4h-2zM0 10h4v2H0zm18 0h4v2h-4zM3 3h3v3H3zm13 0h3v3h-3zM3 16h3v3H3zm13 0h3v3h-3zM8 6h6v2h2v6h-2v2H8v-2H6V8h2z"
+                />
+              </svg>
+            </button>
+          </nav>
+        </header>
+        <section class="intro" aria-labelledby="name">
+          <h1 id="name">Opkirat Thukral<span aria-hidden="true"></span></h1>
+          <p>
+            I study math at <strong>Waterloo</strong> and love building stuff.<br />Previously data &amp; infra at <a class="company" href="#sanofi">Sanofi</a> and
+            <a class="company" href="#toyota">Toyota</a>.<br />Now exploring startups.
+            <a class="company" href="#talk">Let’s talk</a>.
+          </p>
+          <div class="actions">
+            <button id="open-terminal" aria-haspopup="dialog" aria-keyshortcuts="Meta+k Control+k">
+              <svg
+                width="19"
+                height="18"
+                viewBox="0 0 19 18"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+              >
+                <path d="m2 4 5 5-5 5m7 0h8" />
+              </svg>
+              Open terminal <kbd>⌘ K</kbd>
+            </button>
+            <div class="socials" role="group" aria-label="Contact and social links">
+              <a href="mailto:othukral@uwaterloo.ca" aria-label="Email othukral@uwaterloo.ca">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="4.5" width="20" height="15" rx="2.5" />
+                  <path d="m3 6 8 6.2a1.6 1.6 0 0 0 2 0L21 6" />
+                </svg>
+              </a>
+              <a
+                id="github"
+                href="https://github.com/opkirat"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub @opkirat"
+              >
+                <svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.11.8-.25.8-.56v-2.16c-3.24.7-3.92-1.39-3.92-1.39-.53-1.34-1.29-1.7-1.29-1.7-1.05-.73.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.78 2.72 1.27 3.39.97.1-.75.41-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.2-3.12-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.22-1.5 3.2-1.19 3.2-1.19.63 1.6.23 2.78.11 3.08.75.81 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16v3.19c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://www.instagram.com/opthukral/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Instagram @opthukral"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  aria-hidden="true"
+                >
+                  <rect x="1.75" y="1.75" width="20.5" height="20.5" rx="6" />
+                  <circle cx="12" cy="12" r="4.85" />
+                  <circle cx="18.15" cy="5.9" r="1.36" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+              <a href="https://x.com/opthukral" target="_blank" rel="noopener" aria-label="X @opthukral">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    fill-rule="evenodd"
+                    d="M1 1h6.9l5.35 7.37L19.65 1h2.9l-8 9.18L23.8 23h-6.88l-5.99-8.29L3.72 23H.8l8.82-10.1zm3.62 1.85 13.27 18.3h2.26L6.95 2.85Z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </section>
+        <div class="scene">
+          <canvas id="valley" aria-hidden="true"></canvas>
+          <canvas id="motion" aria-hidden="true"></canvas>
+          <a id="traveler" href="#about" aria-label="Meet Opkirat, also known as OP">
+            <span aria-hidden="true">Hey, I’m OP!</span>
+          </a>
+        </div>
+        <div class="landscape-tools">
+          <div class="location">
+            <svg width="16" height="18" viewBox="0 0 16 18" fill="currentColor">
+              <path
+                fill-rule="evenodd"
+                d="M5 0h6v1h2v2h2v7h-2v2h-2v2H9v3H7v-3H5v-2H3v-2H1V3h2V1h2zm1 4v4h4V4z"
+              />
+            </svg>
+            Waterloo, ON<span class="sep">/</span><time id="time"></time>
+          </div>
+          <a class="down" href="#about" aria-label="Scroll to About">
+            <svg width="20" height="20" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true">
+              <path d="M0 2h2v2H0zm2 2h2v2H2zm2 2h2v2H4zm2-2h2v2H6zm2-2h2v2H8z" />
+            </svg>
+          </a>
+          <button id="regenerate" aria-keyshortcuts="R" title="Generate a new landscape">
+            <svg
+              width="19"
+              height="19"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+            >
+              <path
+                d="M1 5h3q2 0 4 3l4 5q2 2 4 2h2m-3-3 3 3-3 3M1 15h3q2 0 4-3m3-4q2-3 5-3h2m-3-3 3 3-3 3"
+              />
+            </svg>
+            New landscape <kbd>R</kbd>
+          </button>
+        </div>
+      </div>
+      <div class="journey">
+        <canvas id="terrain" aria-hidden="true"></canvas>
+        <canvas id="walker" width="14" height="21" aria-hidden="true"></canvas>
+        <section id="about" aria-labelledby="bio-title">
+          <div class="wrap bio">
+            <div class="photo">
+              <a
+                class="portrait"
+                href="./opkirat.png"
+                target="_blank"
+                rel="noopener"
+                aria-label="Open full-size pixel portrait in a new tab"
+              >
+                <img
+                  src="./opkirat.png"
+                  width="136"
+                  height="136"
+                  loading="lazy"
+                  alt="Pixel portrait of Opkirat smiling in glasses and a cream sweater"
+              /></a>
+              <img class="shield" src="./waterloo.svg" alt="University of Waterloo" width="59" height="68" />
+            </div>
+            <div>
+              <h2 tabindex="-1" id="bio-title">I’m <span>OP</span></h2>
+              <p>I study Mathematics at Waterloo, majoring in Scientific Machine Learning.</p>
+              <p>
+                I’ve worked on a voice assistant at Sanofi and built reporting tools at Toyota. Away from
+                the keyboard, I’m a <a class="company" href="#side-quests">competitive dancer</a>.
+              </p>
+            </div>
+          </div>
+        </section>
+        <div class="crossing" id="river"></div>
+        <section id="experience" class="wrap section" aria-labelledby="work-title">
+          <div class="section-heading">
+            <h2 id="work-title" tabindex="-1">Experience<span>.</span></h2>
+            <a class="out" href="https://www.linkedin.com/in/opthukral/" rel="noopener" target="_blank"
+              >LinkedIn ↗</a
+            >
+          </div>
+          <div class="jobs">
+            <article class="job" id="sanofi">
+              <div class="print">
+                <div class="art"><img src="./toronto.svg" width="216" height="50" alt="" /></div>
+              </div>
+              <div>
+                <h3 tabindex="-1">
+                  <img src="./sanofi.svg" alt="Sanofi" width="118" height="32" />
+                </h3>
+                <p class="dates">Data Engineering Intern · Jan – Aug 2026</p>
+                <ul class="story">
+                  <li>dbt, Snowflake and Airflow pipeline for a healthcare voice assistant</li>
+                  <li>C# backend for an agent that evaluates voice responses</li>
+                  <li>AI-populated HTML/CSS dashboards, <strong>saving $10K+ a year</strong></li>
+                  <li>Python migration of reporting from Power BI to Elementum AI</li>
+                </ul>
+              </div>
+            </article>
+            <article class="job" id="toyota">
+              <div class="print">
+                <div class="art"><img src="./road.svg" width="216" height="50" alt="" /></div>
+              </div>
+              <div>
+                <h3 tabindex="-1">
+                  <img src="./toyota.svg" alt="Toyota" width="156" height="28" />
+                </h3>
+                <p class="dates">Data Engineering Intern · Apr – Aug 2025</p>
+                <ul class="story">
+                  <li>SQL and Power BI security reporting, <strong>~60% less effort</strong></li>
+                  <li>Microsoft Graph, AWS Lambda and SQL Server pipeline for Teams data</li>
+                  <li>Copilot in Power BI for querying service tickets</li>
+                  <li>Automated onboarding for 10+ accounts a week</li>
+                  <li>Won the Summer 2025 Co‑op Case Competition</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </section>
+        <div class="crossing" id="forest"></div>
+        <section id="side-quests" class="wrap section" aria-labelledby="quests-title">
+          <h2 tabindex="-1" id="quests-title">Side quests<span>.</span></h2>
+          <div class="prints">
+            <article class="print">
+              <a
+                class="art"
+                href="./dynasty-solo.png"
+                target="_blank"
+                rel="noopener"
+                aria-label="Open full-size solo pixel portrait from Dynasty 2026"
+              >
+                <img
+                  class="dancer"
+                  src="./dynasty-solo.png"
+                  alt="Opkirat holding his Best Dancer trophy"
+                  loading="lazy"
+                  width="1536"
+                  height="1024"
+                />
+              </a>
+              <h3>
+                <a href="https://dynastyartsorganization.com/" target="_blank" rel="noopener"
+                  >Dynasty 2026 <span class="arrow">↗</span></a
+                >
+              </h3>
+              <p>
+                <strong>Best Dancer</strong> at North America’s largest university-only Bhangra &amp;
+                Giddha festival.
+              </p>
+            </article>
+            <article class="print" id="codeify">
+              <div class="art">
+                <img src="./codeify-canada.svg" alt="Codeify Canada logo" width="180" height="180" />
+              </div>
+              <h3>
+                <a href="https://www.instagram.com/codeifycanada/" target="_blank" rel="noopener"
+                  >Codeify Canada <span class="arrow">↗</span></a
+                >
+              </h3>
+              <p>Co-founded a nonprofit. Taught free Python classes in <strong>8 countries</strong>.</p>
+            </article>
+            <article class="print" id="hackify">
+              <div class="art">
+                <img
+                  src="./hackify.svg"
+                  alt="Hackify presented by Codeify Canada"
+                  width="180"
+                  height="180"
+                />
+                <span class="wordmark" aria-hidden="true">HACKIFY</span>
+              </div>
+              <h3>Hackify</h3>
+              <p>Hosted a hackathon with <strong>over 60 participants</strong>.</p>
+            </article>
+          </div>
+        </section>
+        <section id="activity" class="wrap section" aria-labelledby="activity-title">
+          <div class="section-heading">
+            <h2 tabindex="-1" id="activity-title">GitHub activity<span>.</span></h2>
+            <a class="out" href="https://github.com/opkirat" target="_blank" rel="noopener"
+              >@opkirat ↗</a
+            >
+          </div>
+          <div id="calendar" hidden>
+            <h3 id="total"></h3>
+            <div class="weeks">
+              <div id="months" aria-hidden="true"></div>
+              <div
+                id="days"
+                role="group"
+                aria-label="Daily GitHub contributions. Use arrow keys to explore dates."
+              ></div>
+            </div>
+            <div class="calendar-key">
+              <span id="readout" aria-live="polite"></span>
+              <span class="legend" aria-hidden="true"
+                >Less <i></i><i data-level="1"></i><i data-level="2"></i><i data-level="3"></i
+                ><i data-level="4"></i> More</span
+              >
+            </div>
+          </div>
+        </section>
+        <div class="camp">
+          <section id="talk" class="wrap" aria-labelledby="talk-title">
+            <h2 tabindex="-1" id="talk-title">Let’s talk<span>.</span></h2>
+            <p>
+              If you’re building something in the startup space, or anything else, I’d love to talk!
+            </p>
+            <div class="socials" role="group" aria-label="Contact and social links">
+              <a href="mailto:othukral@uwaterloo.ca" aria-label="Email othukral@uwaterloo.ca">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="4.5" width="20" height="15" rx="2.5" />
+                  <path d="m3 6 8 6.2a1.6 1.6 0 0 0 2 0L21 6" />
+                </svg>
+              </a>
+              <a
+                href="https://github.com/opkirat"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub @opkirat"
+              >
+                <svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.11.8-.25.8-.56v-2.16c-3.24.7-3.92-1.39-3.92-1.39-.53-1.34-1.29-1.7-1.29-1.7-1.05-.73.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.78 2.72 1.27 3.39.97.1-.75.41-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.2-3.12-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.22-1.5 3.2-1.19 3.2-1.19.63 1.6.23 2.78.11 3.08.75.81 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16v3.19c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://www.instagram.com/opthukral/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Instagram @opthukral"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  aria-hidden="true"
+                >
+                  <rect x="1.75" y="1.75" width="20.5" height="20.5" rx="6" />
+                  <circle cx="12" cy="12" r="4.85" />
+                  <circle cx="18.15" cy="5.9" r="1.36" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+              <a href="https://x.com/opthukral" target="_blank" rel="noopener" aria-label="X @opthukral">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    fill-rule="evenodd"
+                    d="M1 1h6.9l5.35 7.37L19.65 1h2.9l-8 9.18L23.8 23h-6.88l-5.99-8.29L3.72 23H.8l8.82-10.1zm3.62 1.85 13.27 18.3h2.26L6.95 2.85Z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/opthukral/"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+              >
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    fill-rule="evenodd"
+                    d="M4 1h16a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3V4a3 3 0 0 1 3-3Zm1 8.5V19h3V9.5Zm1.5-4.5a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4ZM10 9.5V19h3v-5c0-1.5.7-2.3 1.9-2.3S16.5 12.5 16.5 14v5h3v-5.7c0-2.6-1.4-4-3.5-4-1.4 0-2.4.6-3 1.5V9.5Z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </section>
+          <canvas id="fire" width="13" height="16" aria-hidden="true"></canvas>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+    <dialog class="console" aria-labelledby="panel-title">
+      <div class="panel-head">
+        <span id="panel-title">guest@opthukral.me ~</span>
+        <button id="close" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.7">
+            <path d="m3 3 12 12M3 15 15 3" />
+          </svg>
+        </button>
+      </div>
+      <section id="terminal">
+        <div class="log" role="log" aria-label="Terminal output"></div>
+        <form>
+          <label for="command">guest ~ $</label>
+          <input
+            id="command"
+            aria-label="Command"
+            type="text"
+            autocomplete="off"
+            spellcheck="false"
+            autocapitalize="off"
+            enterkeyhint="send"
+            maxlength="100"
+          />
+        </form>
+      </section>
+    </dialog>
+    <div role="status" class="sr-only"></div>
+  </body>
+</html>
