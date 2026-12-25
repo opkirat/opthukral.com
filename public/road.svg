@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 50" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ffc78b"/><stop offset=".7" stop-color="#ffeabc"/></linearGradient>
+    <g id="wheel">
+      <path fill="#191720" d="M2 0h6v1h1v1h1v6H9v1H8v1H2V9H1V8H0V2h1V1h1z"/>
+      <path fill="#ba9c8c" d="M4 2h2v1h1v1h1v2H7v1H6v1H4V7H3V6H2V4h1V3h1z"/>
+      <path fill="#554254" d="M4 4h2v2H4z"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h216v50H0z"/>
+  <circle cx="53" cy="15" r="12" fill="#ff612c"/>
+  <path fill="#fff3ca" d="M8 8h35v1H8zm39 4h27v1H47zm87-2h33v1h-33zm50-5h17v1h-17z"/>
+  <path fill="#f9a067" d="M0 22 15 14l8 6 5-3 15 7 13-4 7 3 16-8 11 6 18-5 18 9 9-3 12 2 30-11 8 4 6-5 25 7v18H0z"/>
+  <path fill="#cb5031" d="M0 16l18 8 17 4 13-3 12 3 8-5 15 4 29 5 20-6 14 2 25-8 9 3 16-5 20-9v27H0z"/>
+  <path fill="#632939" d="M0 21l23 6 17 3 30-2 53 5 48-7 22-1 23-7v20H0z"/>
+  <path fill="#302131" d="M0 32h216v18H0z"/>
+  <path fill="#ed9259" d="M0 35h216v1H0zM3 45h33v1H3zm60 0h33v1H63zm60 0h33v1h-33zm60 0h33v1h-33z"/>
+  <g transform="translate(76 19)">
+    <path fill="#191720" d="M0 20V8h9l11-8h22l12 8h8v1h5v2h3v9z"/>
+    <path fill="#fc4e21" d="M1 17V9h9l11-8h20l12 8h9v1h4v2h3v5z"/>
+    <path fill="#492438" d="M15 9l8-7h6v7zm16 0V2h9l10 7z"/>
+    <path fill="#965765" d="M18 8l6-5h3l-5 5zm15 0 4-5h3l-4 5z"/>
+    <path fill="#ffab61" d="M1 9h60v1H1zm20-8h20v1H21z"/>
+    <path fill="#911e29" d="M1 16h68v3H1zm28-4h5v1h-5z"/>
+    <path fill="#fff4c5" d="M62 11h6v2h-4v-1h-2zM1 11h4v2H1z"/>
+    <use href="#wheel" x="9" y="13"/><use href="#wheel" x="51" y="13"/>
+  </g>
+</svg>

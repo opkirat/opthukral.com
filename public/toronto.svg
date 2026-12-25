@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 50" shape-rendering="crispEdges">
+  <title>Pharmacy lab at sunset</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#8363dc"/><stop offset=".58" stop-color="#ff928c"/><stop offset="1" stop-color="#ffcf88"/>
+    </linearGradient>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#443575"/><stop offset="1" stop-color="#9e71c8"/>
+    </linearGradient>
+    <g id="vial">
+      <path fill="#302250" d="M1 0h8v5H8v2h1v1h1v12H0V8h1V7h1V5H1z"/>
+      <path fill="#bee1f6" d="M3 5h4v3h1v1h1v10H1V9h1V8h1z"/>
+      <path fill="#8f6acc" d="M1 11h8v7H1z"/>
+      <path fill="#f7fdff" d="M2 9h1v7H2zm-1-8h7v2H1z"/>
+      <path fill="#ff895b" d="M2 2h6v2H2z"/>
+    </g>
+    <g id="tube">
+      <path fill="#1e193e" d="M0 0h8v3H7v17H6v2H2v-2H1V3H0z"/>
+      <path fill="#daeaff" d="M1 1h6v1H1zm1 2h4v17H2z"/>
+      <path fill="currentColor" d="M2 9h4v11H2zM3 20h2v1H3z"/>
+      <path fill="#fff" d="M2 4h1v12H2z"/>
+    </g>
+    <g id="capsule">
+      <path fill="#261938" d="M2 0h10v1h1v1h1v4h-1v1h-1v1H2V7H1V6H0V2h1V1h1z"/>
+      <path fill="#fff1d1" d="M2 1h5v6H2V6H1V2h1z"/>
+      <path fill="#fa504d" d="M7 1h5v1h1v4h-1v1H7z"/>
+      <path fill="#ffb699" d="M8 2h4v1H8z"/><path fill="#babbeb" d="M2 5h5v2H2z"/>
+      <path fill="#be365b" d="M7 5h5v2H7z"/>
+    </g>
+  </defs>
+  <!-- Wall, window and sunset -->
+  <path fill="url(#wall)" d="M0 0h216v50H0z"/>
+  <path fill="#2c2357" d="M42 0h93v38H42z"/>
+  <path fill="url(#sky)" d="M45 0h87v32H45z"/>
+  <circle cx="75" cy="17" r="10" fill="#ffe39c"/>
+  <path fill="#ffd0ac" d="M45 9h21v1H45zm28 4h21v1H73zm28-9h27v1h-27zm-5 2h14v1H96z"/>
+  <path fill="#bc5e9a" d="m45 20 9-5 10 6 5-2 11 7 12-5 6 3 17-10 10 6 7-4v16H45z"/>
+  <path fill="#714987" d="m45 25 13-4 13 6 14 1 14-5 9 3 15-5 9 3v9H45z"/>
+  <path fill="#39265c" d="M57 0h2v31h-2zm57 0h2v31h-2zM43 30h91v3H43z"/>
+  <path fill="#d087b6" d="M40 33h97v2H40z"/>
+  <!-- Shelves -->
+  <path fill="#2f2153" d="M0 0h37v17H0zm171 0h45v18h-45z"/>
+  <path fill="#8361ad" d="M2 0h33v14H2zm171 0h41v15h-41z"/>
+  <path fill="#c799de" d="M0 14h37v1H0zm171 1h45v1h-45z"/>
+  <g fill="#493376">
+    <path d="M4 5h5v2h1v7H3V7h1zm10-2h5v3h2v8h-9V6h2zm9 3h4v2h1v6h-6V8h1zm7-4h4v12h-4z"/>
+    <path d="M175 2h6v13h-6zm7 2h8v11h-8zm12-1h4v4h2v8h-8V7h2zm10 2h6v2h2v8h-10V7h2z"/>
+  </g>
+  <path fill="#bba3ed" d="M3 9h6v3H3zm10-1h6v4h-6zm10 1h4v2h-4zm153-6h4v2h-4zm6 3h7v1h-7zm11 3h6v3h-6zm10 0h6v3h-6z"/>
+  <path fill="#7cdddb" d="M4 5h5v1H4zm10-2h5v2h-5zm9 3h4v1h-4zm171-3h4v2h-4zm10 2h6v2h-6z"/>
+  <!-- Bench and glassware -->
+  <path fill="#241a42" d="M0 36h216v14H0z"/>
+  <path fill="#9e81d2" d="M0 37h216v9H0z"/>
+  <path fill="#f2c1f1" d="M0 46h216v1H0z"/>
+  <path fill="#5f448c" d="M0 40h54v2H0zm61 1h55v2H61zm68 1h46v2h-46zm51-3h36v2h-36z"/>
+  <use href="#tube" x="5" y="18" color="#f6908b"/>
+  <use href="#tube" x="14" y="18" color="#21ceb7"/>
+  <use href="#tube" x="23" y="18" color="#9d64ef"/>
+  <path fill="#21183e" d="M1 29h34v3h-2v7h2v2H1v-2h2v-7H1zm4 3v7h26v-7z" fill-rule="evenodd"/>
+  <path fill="#dda0e4" d="M2 29h32v1H2z"/>
+  <use href="#vial" x="39" y="20"/>
+  <use href="#vial" x="50" y="20"/>
+  <!-- Medicine carton and amber prescription bottle -->
+  <path fill="#241942" d="M78 11h25v30H78z"/>
+  <path fill="#e5e8ff" d="M79 12h18v28H79z"/>
+  <path fill="#8f74cc" d="M97 12h5v28h-5z"/>
+  <path fill="#7440c1" d="M79 12h18v4H79zm0 19h18v9H79z"/>
+  <path fill="#7950ce" d="M86 18h4v3h3v4h-3v3h-4v-3h-3v-4h3z"/>
+  <path fill="#cba5ff" d="M81 33h10v1H81zm0 2h7v1h-7z"/>
+  <path fill="#271935" d="M109 5h18v8h-2v2h3v2h2v23h-2v2h-21v-2h-2V17h2v-2h4v-2h-2z"/>
+  <path fill="#af4429" d="M112 13h12v3h3v2h2v21h-2v2h-19v-2h-2V18h2v-2h4z"/>
+  <path fill="#fa762f" d="M112 15h10v2h2v23h-15V18h3z"/>
+  <path fill="#ffbf64" d="M109 18h3v21h-3z"/>
+  <path fill="#fff0da" d="M110 6h16v6h-16zm-4 16h23v13h-23z"/>
+  <path fill="#c3abd6" d="M110 10h16v2h-16zm12 12h7v13h-7z"/>
+  <path fill="#7461a4" d="M113 7h1v4h-1zm4 0h1v4h-1zm4 0h1v4h-1zm3 0h1v4h-1z"/>
+  <path fill="#ed5c45" d="M112 24h3v3h3v3h-3v3h-3v-3h-3v-3h3z"/>
+  <path fill="#8d6ea8" d="M120 26h7v1h-7zm0 3h5v1h-5z"/>
+  <use href="#capsule" x="62" y="36"/>
+  <use href="#capsule" x="96" y="38"/>
+  <use href="#capsule" transform="translate(124 41) rotate(-32)"/>
+  <!-- Lab monitor and conical flask -->
+  <path fill="#21183f" d="M141 4h42v30h-17v5h6v2h-21v-2h6v-5h-16z"/>
+  <path fill="#baa5e8" d="M142 5h40v27h-40z"/>
+  <path fill="#182044" d="M144 7h36v22h-36z"/>
+  <path stroke="#52dfce" stroke-width="1.5" fill="none" d="M146 21h5l3-5 5 7 5-12 5 10 4-4 3 4h2"/>
+  <path fill="#76d3e4" d="M146 9h7v1h-7zm0 2h4v1h-4zm0 15h15v1h-15zm28 0h4v1h-4z"/>
+  <path fill="#271c4e" d="M188 16h12v3h-2v8l9 13v3h-26v-3l9-13v-8h-2z"/>
+  <path fill="#b4ecfb" d="M189 17h10v1h-10zm2 2h6v9l8 12v2h-22v-2l8-12z"/>
+  <path fill="#1cbabe" d="M189 32h10l6 9h-22z"/>
+  <path fill="#f5ffff" d="M192 20h1v9h-1zm-6 18h2v2h-2zm3-5h2v3h-2zm7 3h2v2h-2zm-3-6h1v1h-1z"/>
+</svg>
